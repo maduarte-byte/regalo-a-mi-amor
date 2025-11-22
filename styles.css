@@ -1,0 +1,2923 @@
+/* ===== Base y scroll ===== */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+body {
+  background: #ffb6c9;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #4a0022;
+  overflow-y: auto;
+}
+
+/* ===== Mensaje principal ===== */
+.mensaje-regalo {
+  text-align: center;
+  color: #d80000;
+  font-size: clamp(28px, 4.5vw, 48px);
+  font-weight: 800;
+  margin: 60px 20px;
+  line-height: 1.12;
+}
+
+/* ===== Secciones estilo carta ===== */
+.carta-romantica,
+.razones-amor,
+.jennifer-palabras {
+  background: #ffe1eb;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+/* Títulos rojos */
+.carta-romantica h2,
+.razones-amor h2,
+.jennifer-palabras h2 {
+  color: #ff2e63;
+  font-size: 32px;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+/* Texto */
+.carta-romantica p,
+.razones-amor p,
+.jennifer-palabras p {
+  color: #6b0034;
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 20px 0;
+}
+
+/* Firma carta romántica */
+.firma-romantica {
+  font-style: italic;
+  font-weight: 600;
+  font-size: 20px;
+  color: #c3004b;
+}
+
+/* ===== Corazones flotando ===== */
+.carta-romantica::before,
+.carta-romantica::after,
+.razones-amor::before,
+.razones-amor::after,
+.jennifer-palabras::before,
+.jennifer-palabras::after {
+  content: "💖";
+  font-size: 40px;
+  position: absolute;
+  animation: corazones 6s infinite ease-in-out;
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.carta-romantica::before { top: -20px; left: 18px; }
+.carta-romantica::after  { bottom: -20px; right: 18px; }
+
+.razones-amor::before { top: -20px; left: 18px; }
+.razones-amor::after  { bottom: -20px; right: 18px; }
+
+.jennifer-palabras::before { top: -20px; left: 18px; }
+.jennifer-palabras::after  { bottom: -20px; right: 18px; }
+
+@keyframes corazones {
+  0%   { transform: translateY(0) scale(1); opacity: 0.7; }
+  50%  { transform: translateY(-22px) scale(1.15); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 0.7; }
+}
+
+/* ===== Spacer para scroll ===== */
+.spacer {
+  width: 100%;
+  height: 120vh;
+  pointer-events: none;
+  background: transparent;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 520px) {
+  .mensaje-regalo { font-size: 28px; margin: 40px 12px; }
+  .carta-romantica,
+  .razones-amor,
+  .jennifer-palabras { padding: 28px; margin: 20px; }
+  .carta-romantica p,
+  .razones-amor p,
+  .jennifer-palabras p { font-size: 16px; }
+  .spacer { height: 80vh; }
+}
+
+/* ===== Sección Razones por las que te amo (igual a carta romántica) ===== */
+.razones-amo {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+  padding: 0 20px;
+}
+
+.razones-container {
+  background: #ffe1eb; /* igual que la carta romántica */
+  max-width: 900px;
+  width: 100%;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+/* Título rojo */
+.razones-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* Lista de razones */
+.razones-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.razones-lista li {
+  font-size: 20px;
+  color: #6b0034;
+  margin: 16px 0;
+  line-height: 1.6;
+}
+
+/* Corazones decorativos */
+.razones-container::before,
+.razones-container::after {
+  content: "💖";
+  font-size: 40px;
+  position: absolute;
+  animation: razones-corazones 6s infinite ease-in-out;
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.razones-container::before { top: -20px; left: 18px; }
+.razones-container::after  { bottom: -20px; right: 18px; }
+
+@keyframes razones-corazones {
+  0%   { transform: translateY(0) scale(1); opacity: 0.7; }
+  50%  { transform: translateY(-22px) scale(1.15); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 0.7; }
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  .razones-container { padding: 28px; }
+  .razones-titulo { font-size: 26px; }
+  .razones-lista li { font-size: 17px; }
+}
+
+  /* ===== Sección Razones por las que te amo (igual a carta romántica) ===== */
+.razones-amo {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+  padding: 0 20px;
+}
+
+.razones-container {
+  background: #ffe1eb; /* igual que la carta romántica */
+  max-width: 900px;
+  width: 100%;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+/* Título rojo */
+.razones-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* Lista de razones */
+.razones-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.razones-lista li {
+  font-size: 20px;
+  color: #6b0034;
+  margin: 16px 0;
+  line-height: 1.6;
+}
+
+/* Corazones decorativos */
+.razones-container::before,
+.razones-container::after {
+  content: "💖";
+  font-size: 40px;
+  position: absolute;
+  animation: razones-corazones 6s infinite ease-in-out;
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.razones-container::before { top: -20px; left: 18px; }
+.razones-container::after  { bottom: -20px; right: 18px; }
+
+@keyframes razones-corazones {
+  0%   { transform: translateY(0) scale(1); opacity: 0.7; }
+  50%  { transform: translateY(-22px) scale(1.15); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 0.7; }
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  .razones-container { padding: 28px; }
+  .razones-titulo { font-size: 26px; }
+  .razones-lista li { font-size: 17px; }
+}
+ 
+ .jennifer-palabras {
+  background: #ffe1eb; /* igual que la carta romántica */
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+/* Título rojo */
+.jennifer-palabras h2 {
+  margin-top: 0;
+  color: #ff2e63;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+/* Grid del acróstico */
+.acrostico-grid {
+  display: grid;
+  grid-template-columns: 50px 1fr; /* columna de letras fija, columna de significados flexible */
+  gap: 10px 20px; /* espacio entre columnas y filas */
+  justify-items: start;
+  align-items: center;
+  margin: 0 auto;
+  max-width: 600px;
+}
+
+/* Letras */
+.letra {
+  font-weight: 800;
+  font-size: 24px;
+  color: #d80000;
+  text-align: right;
+}
+
+/* Significados */
+.significado {
+  font-size: 18px;
+  color: #6b0034;
+  text-align: left;
+}
+
+/* Firma */
+.firma-jennifer {
+  font-style: italic;
+  font-weight: 600;
+  font-size: 20px;
+  color: #c3004b;
+  margin-top: 20px;
+}
+
+/* Corazones decorativos */
+.jennifer-palabras::before,
+.jennifer-palabras::after {
+  content: "💖";
+  font-size: 40px;
+  position: absolute;
+  animation: corazones 6s infinite ease-in-out;
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.jennifer-palabras::before { top: -20px; left: 18px; }
+.jennifer-palabras::after  { bottom: -20px; right: 18px; }
+
+/* Animación */
+@keyframes corazones {
+  0%   { transform: translateY(0) scale(1); opacity: 0.7; }
+  50%  { transform: translateY(-22px) scale(1.15); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 0.7; }
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  .jennifer-palabras { padding: 28px; }
+  .jennifer-palabras h2 { font-size: 26px; }
+  .letra { font-size: 20px; }
+  .significado { font-size: 16px; }
+  .firma-jennifer { font-size: 18px; }
+}
+/* ===== Sección Momentos Contigo ===== */
+.momentos-contigo {
+  background: #ffe1eb;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+.momentos-contigo h2 {
+  color: #ff2e63;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+/* Corazón animado */
+.corazon-animado {
+  display: inline-block;
+  font-size: 34px;
+  margin-left: 8px;
+  animation: latir 1.2s infinite ease-in-out;
+}
+
+@keyframes latir {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.25); }
+  60% { transform: scale(1); }
+  100% { transform: scale(1); }
+}
+
+/* Grid */
+.momentos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* Contenedor de imagen + overlay */
+.momento-img-container {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(255, 70, 120, 0.15);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Imagen */
+.momento-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+/* Overlay oculto */
+.momento-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 46, 99, 0.85);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  text-align: center;
+  font-size: 20px;
+  opacity: 0;
+  transform: scale(1.05);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+  border-radius: 15px;
+}
+
+/* Hover: activar la magia */
+.momento-img-container:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 28px rgba(255, 70, 120, 0.35);
+}
+
+.momento-img-container:hover img {
+  transform: scale(1.15);  
+  opacity: 0.15;           
+}
+
+.momento-img-container:hover .momento-overlay {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  .momentos-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .momento-img-container {
+    height: 320px;
+  }
+  
+  .momento-overlay {
+    font-size: 17px;
+  }
+}
+.cuando-pienso {
+  background: #ffe1eb;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+.cuando-pienso-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.cuando-pienso-texto {
+  color: #6b0034;
+  font-size: 20px;
+  line-height: 2;
+}
+
+/* Animación de emojis flotando */
+.emoji {
+  display: inline-block;
+  animation: flotar 3s infinite ease-in-out;
+  transform-origin: center;
+}
+
+.emoji:nth-child(1) { animation-delay: 0s; }
+.emoji:nth-child(2) { animation-delay: 0.3s; }
+.emoji:nth-child(3) { animation-delay: 0.6s; }
+.emoji:nth-child(4) { animation-delay: 0.9s; }
+.emoji:nth-child(5) { animation-delay: 1.2s; }
+
+@keyframes flotar {
+  0% { transform: translateY(0) scale(1); }
+  25% { transform: translateY(-6px) scale(1.1); }
+  50% { transform: translateY(0) scale(1); }
+  75% { transform: translateY(6px) scale(1.05); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+@media (max-width: 520px) {
+  .cuando-pienso { padding: 28px; }
+  .cuando-pienso-titulo { font-size: 26px; }
+  .cuando-pienso-texto { font-size: 18px; }
+}
+
+/* ===== NUEVA SECCIÓN: Lo que te prometo ===== */
+.lo-que-prometo {
+  background: #ffe1eb;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+/* Título con animación en la rosa */
+.lo-que-prometo-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.lo-que-prometo-titulo .emoji-rosa {
+  display: inline-block;
+  animation: flotar 3s infinite ease-in-out;
+}
+
+/* Lista de promesas */
+.lo-que-prometo-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 20px;
+  color: #6b0034;
+  line-height: 2.3;
+  text-align: left;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Animación de los emojis de cada línea */
+.lo-que-prometo .emoji {
+  display: inline-block;
+  margin-right: 10px;
+  animation: flotar 3s infinite ease-in-out;
+}
+
+/* Movimiento flotante */
+@keyframes flotar {
+  0% { transform: translateY(0) scale(1); }
+  25% { transform: translateY(-6px) scale(1.1); }
+  50% { transform: translateY(0) scale(1); }
+  75% { transform: translateY(6px) scale(1.05); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+/* Corazones en el borde */
+.lo-que-prometo .heart {
+  position: absolute;
+  font-size: 25px;
+  animation: flotar 4s infinite ease-in-out;
+  opacity: 0.85;
+}
+
+.heart-1 { top: 14px; left: 14px; animation-delay: 0.2s; }
+.heart-2 { top: 14px; right: 14px; animation-delay: 0.5s; }
+.heart-3 { bottom: 14px; left: 14px; animation-delay: 0.8s; }
+.heart-4 { bottom: 14px; right: 14px; animation-delay: 1.1s; }
+
+/* Responsive */
+@media (max-width: 520px) {
+  .lo-que-prometo { padding: 28px; }
+  .lo-que-prometo-titulo { font-size: 26px; }
+  .lo-que-prometo-lista { font-size: 18px; }
+  .lo-que-prometo .heart { font-size: 21px; }
+}
+
+/* ==== SECTION: Cosas que me gustan de ti ==== */
+.cosas-que-me-gustan {
+  width: 100%;
+  display: flex;
+  justify-content: center; /* centra el cuadro */
+  margin: 60px 0;
+  padding: 0 20px;
+}
+
+.cosas-que-me-gustan-container {
+  background: #ffe1eb;
+  max-width: 900px;
+  width: 100%;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center; 
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+  margin: 0 auto; /* asegura centrado */
+}
+
+/* Título */
+.cosas-que-me-gustan-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* Lista */
+.cosas-que-me-gustan-lista {
+  list-style: none;
+  margin: 0 auto; /* centra la lista dentro del cuadro */
+  padding: 0;
+  text-align: left; /* la lista se ve ordenada */
+  max-width: 85%; /* evita que se desborde */
+}
+
+.cosas-que-me-gustan-lista li {
+  font-size: 20px;
+  color: #6b0034;
+  margin: 12px 0;
+  line-height: 1.6;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Emojis con animación */
+.cosas-que-me-gustan-lista .emoji,
+.emoji-animado {
+  animation: emoji-mover 2s infinite ease-in-out;
+  display: inline-block;
+}
+
+@keyframes emoji-mover {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+/* Corazones decorativos */
+.cosas-que-me-gustan-container::before,
+.cosas-que-me-gustan-container::after {
+  content: "💖";
+  font-size: 40px;
+  position: absolute;
+  animation: emoji-mover 2.6s infinite ease-in-out;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+.cosas-que-me-gustan-container::before {
+  top: -20px;
+  left: 18px;
+}
+
+.cosas-que-me-gustan-container::after {
+  bottom: -20px;
+  right: 18px;
+}
+
+/* ==== SECTION: Mensaje oculto ==== */
+.mensaje-oculto {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 60px 0;
+  padding: 0 20px;
+}
+
+.mensaje-oculto-container {
+  background: #ffe1eb;
+  max-width: 900px;
+  width: 100%;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+  margin: 0 auto;
+}
+
+/* Título */
+.mensaje-oculto-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* Texto inicial */
+.mensaje-oculto-texto {
+  font-size: 20px;
+  color: #6b0034;
+  margin-bottom: 20px;
+}
+
+/* Mensaje oculto */
+.mensaje-secreto {
+  font-size: 24px;
+  color: #6b0034;
+  background: rgba(255, 255, 255, 0.55);
+  padding: 22px;
+  border-radius: 16px;
+  opacity: 0;
+  transition: opacity 0.55s ease-in-out;
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+/* Revelar al pasar o hacer clic */
+.mensaje-oculto-container:hover .mensaje-secreto,
+.mensaje-secreto:active {
+  opacity: 1;
+}
+
+/* Emoji animado */
+.emoji-animado {
+  animation: emoji-mover 2s infinite ease-in-out;
+  display: inline-block;
+}
+
+/* Corazones decorativos */
+.mensaje-oculto-container::before,
+.mensaje-oculto-container::after {
+  content: "💖";
+  font-size: 40px;
+  position: absolute;
+  animation: emoji-mover 2.6s infinite ease-in-out;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+.mensaje-oculto-container::before {
+  top: -20px;
+  left: 18px;
+}
+
+.mensaje-oculto-container::after {
+  bottom: -20px;
+  right: 18px;
+}
+
+/* Reutilización de animación existente */
+@keyframes emoji-mover {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+/* ==== SECTION: Sueños contigo 💞 (versión ampliada) ==== */
+.suenos-contigo {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 80px 0;
+  padding: 0 20px;
+}
+
+.suenos-contigo-container {
+  background: #ffe1eb;
+  max-width: 1200px; /* MÁS GRANDE */
+  width: 100%;
+  padding: 65px; /* MÁS ESPACIO INTERNO */
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 10px 38px rgba(255, 70, 120, 0.22);
+  position: relative;
+}
+
+/* Título */
+.suenos-contigo-title {
+  color: #ff2e63;
+  font-size: 45px; /* MÁS GRANDE */
+  font-weight: 800;
+  margin-bottom: 45px;
+}
+
+/* GRID DE 5 */
+.suenos-cards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 25px; /* MÁS ESPACIO ENTRE TARJETAS */
+}
+
+.suenos-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px; /* MÁS REDONDO */
+  cursor: pointer;
+  height: 310px; /* MÁS GRANDE */
+}
+
+/* Imagen */
+.suenos-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity .45s ease, transform .45s ease;
+}
+
+.suenos-card:hover img {
+  opacity: 0;
+  transform: scale(1.1);
+}
+
+/* MENSAJE EN HOVER */
+.suenos-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 55, 115, 0.82); /* 💗 FONDO ROSA CARMESÍ */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px;
+  font-size: 22px;
+  color: white;
+  font-weight: 600;
+  line-height: 1.6;
+  text-align: center;
+  opacity: 0;
+  backdrop-filter: blur(4px);
+  transition: opacity .5s ease;
+}
+
+
+.suenos-card:hover .suenos-overlay {
+  opacity: 1;
+}
+
+/* CORAZONES DECORATIVOS */
+.suenos-contigo-container::before,
+.suenos-contigo-container::after {
+  content: "💞";
+  font-size: 50px; /* MÁS GRANDE */
+  position: absolute;
+  animation: emoji-mover 2.6s infinite ease-in-out;
+  pointer-events: none;
+  opacity: 0.88;
+}
+
+.suenos-contigo-container::before {
+  top: -30px;
+  left: 28px;
+}
+
+.suenos-contigo-container::after {
+  bottom: -30px;
+  right: 28px;
+}
+
+
+/* ==== SECTION: Si estuvieras aquí ahora mismo… ==== */
+.si-estuvieras-aqui {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 60px 0;
+  padding: 0 20px;
+}
+
+.si-estuvieras-aqui-container {
+  background: #ffe1eb;
+  max-width: 900px;
+  width: 100%;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+}
+
+/* Título */
+.si-estuvieras-aqui-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* Lista */
+.si-estuvieras-aqui-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.si-estuvieras-aqui-lista li {
+  font-size: 20px;
+  color: #6b0034;
+  margin: 12px 0;
+  line-height: 1.6;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Animación de emojis */
+.si-estuvieras-aqui-lista .emoji,
+.emoji-animado {
+  animation: emoji-mover 2s infinite ease-in-out;
+  display: inline-block;
+}
+
+@keyframes emoji-mover {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+/* CORAZONES decorativos */
+.si-estuvieras-aqui-container::before,
+.si-estuvieras-aqui-container::after {
+  content: "💞";
+  font-size: 40px;
+  position: absolute;
+  animation: emoji-mover 2.6s infinite ease-in-out;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+.si-estuvieras-aqui-container::before {
+  top: -20px;
+  left: 18px;
+}
+
+.si-estuvieras-aqui-container::after {
+  bottom: -20px;
+  right: 18px;
+}
+/* Sección completa */
+#canciones {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 0;
+  text-align: center;
+}
+
+/* Título */
+#canciones h2 {
+  font-size: 36px;
+  margin-bottom: 45px;
+  color: #ff005f;
+  font-weight: bold;
+  text-shadow: 0 0 8px rgba(255, 0, 95, 0.6);
+}
+
+/* Quitar subrayado de los enlaces */
+.video-link {
+  text-decoration: none;
+}
+
+/* Cuadro del video */
+.video-box {
+  position: relative;
+  margin-bottom: 45px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 3px solid #ff005f;
+  box-shadow: 0 0 18px rgba(255, 0, 95, 0.8);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Miniatura del video */
+.video-box img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Título con fondo */
+.titulo-video {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 12px 0;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  background: rgba(255, 0, 95, 0.7);
+  backdrop-filter: blur(2px);
+}
+
+/* Efecto al pasar mouse */
+.video-box:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 28px rgba(255, 0, 95, 1);  
+}
+
+/* ==== SECTION: Tipo poema de regalos simbólicos ==== */
+.poema-regalos {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 60px 0;
+  padding: 0 20px;
+}
+
+.poema-regalos-container {
+  background: #ffe1eb;
+  max-width: 900px;
+  width: 100%;
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+/* Título */
+.poema-regalos-title {
+  color: #ff2e63;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* Lista */
+.poema-regalos-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.poema-regalos-lista li {
+  font-size: 20px;
+  color: #6b0034;
+  margin: 12px 0;
+  line-height: 1.6;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Emojis con animación */
+.poema-regalos-lista .emoji {
+  animation: emoji-mover 2s infinite ease-in-out;
+  display: inline-block;
+}
+
+@keyframes emoji-mover {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+/* Emoji del título */
+.emoji-animado {
+  animation: emoji-mover 1.7s infinite ease-in-out;
+  display: inline-block;
+}
+
+/* Corazones decorativos */
+.poema-regalos-container::before,
+.poema-regalos-container::after {
+  content: "💖";
+  font-size: 40px;
+  position: absolute;
+  animation: emoji-mover 2.6s infinite ease-in-out;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+.poema-regalos-container::before {
+  top: -20px;
+  left: 18px;
+}
+
+.poema-regalos-container::after {
+  bottom: -20px;
+  right: 18px;
+}
+
+/* ===== Sección: Protegido por contraseña ===== */
+.password-section {
+  display: flex;
+  justify-content: center;
+  margin: 40px 20px;
+}
+
+.password-box {
+  background: #fff0f6;               /* rosa suave, consistente con tus otras cajas */
+  max-width: 900px;                  /* coincide con otras sections */
+  width: 100%;
+  padding: 32px;
+  border-radius: 20px;
+  position: relative;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  overflow: hidden;
+}
+
+/* Corazones en los bordes (decorativos) */
+.heart-edge {
+  position: absolute;
+  font-size: 34px;
+  opacity: 0.9;
+  pointer-events: none;
+  animation: floatHearts 3s infinite ease-in-out;
+}
+
+.heart-left { left: 18px; top: 12px; }
+.heart-right { right: 18px; bottom: 12px; animation-delay: 1.5s; }
+
+@keyframes floatHearts {
+  0% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-8px) rotate(-8deg); }
+  50% { transform: translateY(0) rotate(0deg); }
+  75% { transform: translateY(8px) rotate(8deg); }
+  100% { transform: translateY(0) rotate(0deg); }
+}
+
+/* Título y subtítulo */
+.password-title {
+  color: #d6336c;
+  font-size: 28px;
+  margin: 0 0 8px 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.password-sub {
+  color: #6b0034;
+  margin: 0 0 18px 0;
+  font-size: 16px;
+}
+
+/* Input y botón */
+.password-input {
+  width: 100%;
+  max-width: 560px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 2px solid #ffb3c6;
+  font-size: 16px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.password-input:focus {
+  box-shadow: 0 6px 18px rgba(255, 70, 120, 0.14);
+  border-color: #ff4d6d;
+}
+
+/* Acciones */
+.password-actions {
+  margin-top: 12px;
+}
+
+.password-btn {
+  margin-top: 6px;
+  padding: 10px 18px;
+  background: linear-gradient(90deg, #ff4d6d, #ff2e63);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 0 6px 20px rgba(255, 70, 120, 0.18);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.password-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(255, 70, 120, 0.28);
+}
+
+/* Feedback (errores / mensajes) */
+.pw-feedback {
+  margin-top: 12px;
+  min-height: 22px;
+  font-size: 15px;
+  color: #6b0034;
+}
+
+.feedback-error {
+  color: #b0002a;
+  font-weight: 600;
+}
+
+/* Mensaje secreto (oculto por defecto) */
+.secret-message {
+  display: none;
+  margin-top: 18px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.18), rgba(255,255,255,0));
+  padding: 18px;
+  border-radius: 12px;
+  color: #c2255c;
+  font-size: 18px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.25);
+  text-align: center;
+}
+
+/* Animación de revelado */
+.secret-message.reveal {
+  animation: fadeUp 420ms ease forwards;
+  display: block;
+}
+
+@keyframes fadeUp {
+  0%   { opacity: 0; transform: translateY(10px) scale(0.99); }
+  60%  { opacity: 1; transform: translateY(-6px) scale(1.02); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.secret-text {
+  margin: 8px 0 0 0;
+  line-height: 1.5;
+}
+
+/* accesibilidad: oculto para pantalla visible, pero disponible para lectores */
+.sr-only {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0);
+  white-space: nowrap; border: 0;
+}
+
+/* Responsive — que coincida con tamaño de otras secciones */
+@media (max-width: 520px) {
+  .password-box {
+    padding: 22px;
+    border-radius: 16px;
+  }
+
+  .password-title { font-size: 22px; }
+  .password-input { font-size: 15px; }
+  .password-btn { font-size: 15px; padding: 10px 16px; }
+  .secret-message { font-size: 16px; }
+  .heart-edge { font-size: 28px; }
+}
+/* ====== CONTENEDOR GENERAL ====== */
+
+.caja-recuerdos {
+  padding: 40px;
+  text-align: center;
+  position: relative;
+}
+
+/* Caja principal */
+.recuerdos-box {
+  position: relative;
+  padding: 25px;
+  border-radius: 20px;
+  background: #fff0f5;
+  box-shadow: 0 0 25px rgba(255, 100, 150, 0.4);
+  border: 4px solid #ff8db7;
+  overflow: hidden;
+}
+
+/* ====== CORAZONES ANIMADOS EN LOS BORDES ====== */
+
+.hearts::before,
+.hearts::after {
+  content: "❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️";
+  position: absolute;
+  width: 100%;
+  font-size: 22px;
+  animation: floatHearts 3s infinite linear;
+  z-index: 3;
+  left: 0;
+}
+
+.hearts::before {
+  top: -5px;
+}
+
+.hearts::after {
+  bottom: -5px;
+}
+
+@keyframes floatHearts {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ====== TITULOS ====== */
+
+.recuerdos-title {
+  font-size: 28px;
+  color: crimson;
+  font-weight: bold;
+}
+
+.recuerdos-desc {
+  margin-bottom: 20px;
+  font-size: 18px;
+  color: #c6003f;
+}
+
+.subtitulo {
+  margin-top: 35px;
+  font-size: 22px;
+  color: #b3003c;
+  text-shadow: 1px 1px 2px white;
+}
+
+/* ====== REGALO ANIMADO ====== */
+
+.gift-container {
+  font-size: 60px;
+  cursor: pointer;
+  transition: transform .3s ease;
+}
+
+.gift-container:hover {
+  transform: scale(1.2) rotate(-5deg);
+}
+
+/* ====== CONTENIDO OCULTO ====== */
+
+.memories-content {
+  display: none;
+  margin-top: 30px;
+  animation: fadeIn .4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ====== FILAS DE CONTENIDO ====== */
+
+.media-row {
+  display: flex;
+  gap: 22px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+/* ====== CUADROS (IMÁGENES Y AUDIOS) SIN RECORTES ====== */
+
+.media-item {
+  position: relative;
+  width: 320px;
+  height: 450px;            /* ← AUMENTADO PARA FOTOS VERTICALES */
+  border-radius: 18px;
+  overflow: hidden;
+  border: 3px solid #ff6fa5;
+  cursor: pointer;
+  transition: transform .3s ease, box-shadow .3s ease;
+  background: #ffd2e8;
+}
+
+.media-item:hover {
+  transform: scale(1.10);
+  box-shadow: 0 0 25px rgba(255, 70, 120, 0.6);
+}
+
+/* ====== IMÁGENES SIN RECORTE ====== */
+
+.media-item img {
+  width: 100%;
+  height: 100%;
+
+  /* 🔥 CORRECCIÓN IMPORTANTE */
+  object-fit: contain;       /* ← NO recorta la imagen */
+  background: #000;          /* para que no queden espacios blancos */
+}
+
+/* ====== AUDIOS GRANDES ====== */
+
+.audio-item {
+  width: 320px;
+  height: 150px;             /* Ajustado para armonía */
+  padding: 10px;
+}
+
+.audio-item audio {
+  width: 100%;
+  height: 100%;
+  background: #ffe3ef;
+  border-radius: 12px;
+  transition: filter .3s ease;
+}
+
+.audio-item:hover audio {
+  filter: brightness(1.3);
+}
+
+/* ====== OVERLAY ROSA CARMESÍ ====== */
+
+/* ====== OVERLAY ROSA CARMESÍ ====== */
+.hover-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(220, 20, 60, 0.88);
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  padding: 10px;
+  text-align: center;
+  transition: opacity .3s ease;
+
+  /* 🔥 IMPORTANTE: permite reproducir el audio */
+  pointer-events: none;
+}
+
+
+.media-item:hover .hover-text {
+  opacity: 1;
+}
+
+/* ====== RESPONSIVE ====== */
+
+@media (max-width: 900px) {
+  .media-row {
+    flex-wrap: wrap;
+  }
+
+  .media-item {
+    width: 280px;
+    height: 400px;    /* mantiene proporción vertical */
+  }
+
+  .audio-item {
+    width: 270px;
+    height: 140px;
+  }
+}
+
+@media (max-width: 600px) {
+  .media-item {
+    width: 90%;
+    height: 420px;
+  }
+
+  .audio-item {
+    width: 90%;
+    height: 150px;
+  }
+}
+
+/* ===== SECCIÓN: Consejos para días difíciles ===== */
+.consejos-dias-dificiles {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 60px 0;
+  padding: 0 20px;
+}
+
+.consejos-container {
+  background: #ffe1eb; /* Fondo rosa claro */
+  max-width: 900px;
+  width: 100%;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: left;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+/* Título dentro del cuadro */
+.consejos-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #ff2e63;
+  text-align: center;
+}
+
+/* Emoji animado en título */
+.emoji-animado {
+  display: inline-block;
+  animation: emoji-mover 1.7s infinite ease-in-out;
+}
+
+/* Animación para emojis del título y flores */
+@keyframes emoji-mover {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+/* Lista de consejos */
+.consejos-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.consejos-lista li {
+  font-size: 20px;
+  color: #6b0034;
+  margin: 12px 0;
+  line-height: 1.6;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Flores animadas */
+.emoji-flor {
+  display: inline-block;
+  animation: flor-mover 2s infinite ease-in-out;
+}
+
+@keyframes flor-mover {
+  0% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-3px) rotate(-5deg); }
+  50% { transform: translateY(0) rotate(0deg); }
+  75% { transform: translateY(-3px) rotate(5deg); }
+  100% { transform: translateY(0) rotate(0deg); }
+}
+
+/* Corazones decorativos */
+.consejos-container::before,
+.consejos-container::after {
+  content: "💖";
+  font-size: 40px;
+  position: absolute;
+  animation: emoji-mover 2.6s infinite ease-in-out;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+.consejos-container::before {
+  top: -20px;
+  left: 18px;
+}
+
+.consejos-container::after {
+  bottom: -20px;
+  right: 18px;
+}
+
+/* Sección del contador */
+.contador-tiempo {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.marco-corazones {
+  width: 600px;
+  background: #ffe4ec;
+  padding: 25px;
+  text-align: center;
+  border-radius: 20px;
+  position: relative;
+  animation: aparecer 1.4s ease;
+}
+
+/* Animación del cuadro */
+@keyframes aparecer {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.marco-corazones h2 {
+  font-size: 26px;
+  color: #e60073;
+  margin-bottom: 20px;
+}
+
+/* Texto tiempo */
+.tiempo-box {
+  font-size: 23px;
+  font-weight: bold;
+  color: #b30059;
+}
+
+/* Corazones animados borde */
+.marco-corazones::before,
+.marco-corazones::after {
+  content: "💗 💖 💘 💞 💗 💖 💘 💞 💗 💖 💘 💞";
+  position: absolute;
+  width: 100%;
+  left: 0;
+  font-size: 22px;
+  animation: moverCorazones 5s linear infinite;
+  color: #ff006a;
+}
+
+.marco-corazones::before {
+  top: -18px;
+}
+
+.marco-corazones::after {
+  bottom: -18px;
+}
+
+@keyframes moverCorazones {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-120px); }
+}
+
+/* Sección contador de cumpleaños */
+.contador-cumple {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.marco-corazones-cumple {
+  width: 600px;
+  background: #ffe4ec;
+  padding: 25px;
+  text-align: center;
+  border-radius: 20px;
+  position: relative;
+  animation: aparecerCuadro 1.4s ease;
+}
+
+/* Animación aparición */
+@keyframes aparecerCuadro {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.marco-corazones-cumple h2 {
+  font-size: 26px;
+  color: #d3006e;
+  margin-bottom: 20px;
+}
+
+.cumple-box {
+  font-size: 23px;
+  font-weight: bold;
+  color: #a30052;
+}
+
+/* Corazones animados en borde */
+.marco-corazones-cumple::before,
+.marco-corazones-cumple::after {
+  content: "💗 💖 💘 💞 💗 💖 💘 💞 💗 💖 💘 💞";
+  position: absolute;
+  width: 100%;
+  left: 0;
+  font-size: 22px;
+  animation: corazonesMover 5s linear infinite;
+  color: #ff006a;
+}
+
+.marco-corazones-cumple::before {
+  top: -18px;
+}
+
+.marco-corazones-cumple::after {
+  bottom: -18px;
+}
+
+@keyframes corazonesMover {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-120px); }
+}
+
+/* ===== Sección: Como me siento con tigo ===== */
+.como-me-siento {
+  display: flex;
+  justify-content: center;
+  margin: 40px 20px;
+}
+
+.como-box {
+  background: #ffe1eb;                /* acorde con otras secciones */
+  max-width: 900px;                  /* mismo ancho que las otras secciones */
+  width: 100%;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: left;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Corazones decorativos (bordes) */
+.hearts-deco::before,
+.hearts-deco::after {
+  content: "💖";
+  position: absolute;
+  font-size: 40px;
+  opacity: 0.8;
+  pointer-events: none;
+  animation: corazonesFloat 5s infinite ease-in-out;
+}
+
+.hearts-deco::before { top: -10px; left: 18px; transform-origin: center; }
+.hearts-deco::after  { bottom: -10px; right: 18px; transform-origin: center; }
+
+@keyframes corazonesFloat {
+  0%   { transform: translateY(0) scale(1); opacity: 0.7; }
+  50%  { transform: translateY(-18px) scale(1.12); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 0.7; }
+}
+
+/* Título */
+.como-title {
+  color: #ff2e63;
+  font-size: clamp(22px, 3.2vw, 32px);
+  margin: 0 0 18px 0;
+  text-align: center;
+}
+
+/* Contenido (párrafos) */
+.como-contenido p {
+  color: #6b0034;
+  font-size: clamp(16px, 1.6vw, 18px);
+  line-height: 1.7;
+  margin: 14px 0;
+}
+
+/* Último párrafo — énfasis */
+.como-contenido p:last-child {
+  font-weight: 700;
+  color: #c3004b;
+  text-align: center;
+  margin-top: 18px;
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  .como-box {
+    padding: 26px;
+    border-radius: 16px;
+  }
+  .como-title { font-size: 22px; }
+  .como-contenido p { font-size: 15px; }
+}
+/* ===== Sección estilo carta ===== */
+.mensajes-no-dichos {
+  background: #ffe1eb;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+/* Título */
+.mensajes-no-dichos h2 {
+  color: #ff2e63;
+  font-size: 32px;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+/* ===== Fila de emojis animados ===== */
+.emoji-linea {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.emoji-linea span {
+  font-size: 32px;
+}
+
+/* ===== Emoji con animación (fila + texto) ===== */
+.emoji-mov {
+  display: inline-block;
+  font-size: 28px;
+  animation: flotarEmoji 2.8s ease-in-out infinite;
+}
+
+/* Animación del emoji */
+@keyframes flotarEmoji {
+  0%   { transform: translateY(0); opacity: 1; }
+  50%  { transform: translateY(-12px); opacity: 0.9; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Texto interno */
+.mensajes-texto p {
+  color: #6b0034;
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 12px 0;
+}
+
+/* ===== Corazones flotando ===== */
+.mensajes-no-dichos::before,
+.mensajes-no-dichos::after {
+  content: "💖";
+  font-size: 40px;
+  position: absolute;
+  animation: corazones 6s infinite ease-in-out;
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.mensajes-no-dichos::before { top: -20px; left: 18px; }
+.mensajes-no-dichos::after  { bottom: -20px; right: 18px; }
+
+@keyframes corazones {
+  0%   { transform: translateY(0) scale(1); opacity: 0.7; }
+  50%  { transform: translateY(-22px) scale(1.15); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 0.7; }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 520px) {
+  .mensajes-no-dichos { padding: 28px; margin: 20px; }
+  .emoji-linea span { font-size: 26px; }
+  .emoji-mov { font-size: 24px; }
+  .mensajes-texto p { font-size: 16px; }
+}
+
+/* ===== Sección poética con mismo estilo de cuadro ===== */
+.descripcion-poetica {
+  background: #ffe1eb; 
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+/* Título */
+.descripcion-poetica h2 {
+  color: #ff2e63;
+  font-size: 32px;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+/* Texto */
+.descripcion-poetica p {
+  color: #6b0034;
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 20px 0;
+}
+
+/* ===== Corazones flotando en la sección ===== */
+.descripcion-poetica::before,
+.descripcion-poetica::after {
+  content: "💖";
+  font-size: 40px;
+  position: absolute;
+  animation: corazones 6s infinite ease-in-out;
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.descripcion-poetica::before { top: -20px; left: 18px; }
+.descripcion-poetica::after  { bottom: -20px; right: 18px; }
+
+/* ===== Animación para emojis dentro de <span> ===== */
+.emoji {
+  display: inline-block;
+  margin-right: 10px;
+  animation: flotar 3s infinite ease-in-out;
+}
+
+/* Diferentes delays para emojis */
+.descripcion-poetica p:nth-child(2) .emoji { animation-delay: 0s; }
+.descripcion-poetica p:nth-child(3) .emoji { animation-delay: 0.2s; }
+.descripcion-poetica p:nth-child(4) .emoji { animation-delay: 0.4s; }
+.descripcion-poetica p:nth-child(5) .emoji { animation-delay: 0.6s; }
+.descripcion-poetica p:nth-child(6) .emoji { animation-delay: 0.8s; }
+.descripcion-poetica p:nth-child(7) .emoji { animation-delay: 1s; }
+.descripcion-poetica p:nth-child(8) .emoji { animation-delay: 1.2s; }
+.descripcion-poetica p:nth-child(9) .emoji { animation-delay: 1.4s; }
+.descripcion-poetica p:nth-child(10) .emoji { animation-delay: 1.6s; }
+.descripcion-poetica p:nth-child(11) .emoji { animation-delay: 1.8s; }
+.descripcion-poetica p:nth-child(12) .emoji { animation-delay: 2s; }
+.descripcion-poetica p:nth-child(13) .emoji { animation-delay: 2.2s; }
+.descripcion-poetica p:nth-child(14) .emoji { animation-delay: 2.4s; }
+
+/* Animación flotante para emojis */
+@keyframes flotar {
+  0% { transform: translateY(0) scale(1); }
+  25% { transform: translateY(-6px) scale(1.1); }
+  50% { transform: translateY(0) scale(1); }
+  75% { transform: translateY(6px) scale(1.05); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+/* Animación de los corazones */
+@keyframes corazones {
+  0%   { transform: translateY(0) scale(1); opacity: 0.7; }
+  50%  { transform: translateY(-22px) scale(1.15); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 0.7; }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 520px) {
+  .descripcion-poetica {
+    padding: 28px;
+    margin: 20px;
+  }
+  .descripcion-poetica p { font-size: 16px; }
+}
+
+
+/* ===== Sección: El tesoro más bonito que encontré ===== */
+.tesoro-mas-bonito {
+  display: flex;
+  justify-content: center;
+  margin: 40px 20px;
+}
+
+.tesoro-box {
+  background: #ffe1eb;                
+  max-width: 900px;                  
+  width: 100%;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: left;
+  box-shadow: 0 8px 30px rgba(255,70,120,0.18);
+  position: relative;
+  overflow: hidden;
+
+  /* Animación caja */
+  transform: scaleY(0);
+  transform-origin: top;
+  animation: abrirCaja 0.8s forwards ease-out;
+}
+
+/* Decoración corazones */
+.tesoro-box .hearts-deco::before,
+.tesoro-box .hearts-deco::after {
+  content: "💖";
+  position: absolute;
+  font-size: 40px;
+  opacity: 0.8;
+  pointer-events: none;
+  animation: corazonesFloat 5s infinite ease-in-out;
+}
+
+.tesoro-box .hearts-deco::before { top: -10px; left: 18px; }
+.tesoro-box .hearts-deco::after  { bottom: -10px; right: 18px; }
+
+/* Título */
+.tesoro-title {
+  color: #ff2e63;
+  font-size: clamp(22px, 3.2vw, 32px);
+  margin: 0 0 18px 0;
+  text-align: center;
+}
+
+/* Contenido */
+.tesoro-contenido p {
+  color: #6b0034;
+  font-size: clamp(16px, 1.6vw, 18px);
+  line-height: 1.7;
+  margin: 18px 0;
+
+  /* Animación aparición */
+  opacity: 0;
+  transform: translateY(20px);
+  animation: aparecerTexto 0.8s forwards ease-out;
+}
+
+.tesoro-contenido p:nth-child(1) { animation-delay: 0.6s; }
+.tesoro-contenido p:nth-child(2) { animation-delay: 0.8s; }
+.tesoro-contenido p:nth-child(3) { animation-delay: 1s; }
+.tesoro-contenido p:nth-child(4) { animation-delay: 1.2s; }
+
+/* ===== Emojis animados ===== */
+.emoji-mov {
+  display: inline-block;
+  animation: flotar 3s ease-in-out infinite, giro 4s linear infinite;
+}
+
+/* Flotar */
+@keyframes flotar {
+  0%   { transform: translateY(0); }
+  25%  { transform: translateY(-6px); }
+  50%  { transform: translateY(0); }
+  75%  { transform: translateY(6px); }
+  100% { transform: translateY(0); }
+}
+
+/* Giro */
+@keyframes giro {
+  0%   { transform: rotate(0deg); }
+  50%  { transform: rotate(15deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* Corazones flotando */
+@keyframes corazonesFloat {
+  0%   { transform: translateY(0) scale(1); opacity: 0.7; }
+  50%  { transform: translateY(-18px) scale(1.12); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 0.7; }
+}
+
+/* Animación caja */
+@keyframes abrirCaja {
+  0% { transform: scaleY(0); }
+  100% { transform: scaleY(1); }
+}
+
+/* Animación de texto */
+@keyframes aparecerTexto {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  .tesoro-box {
+    padding: 26px;
+    border-radius: 16px;
+  }
+  .tesoro-title { font-size: 22px; }
+  .tesoro-contenido p { font-size: 15px; }
+}
+
+/* Estilo para sección "Un lugar para volver cuando te sientas triste" */
+.lugar-tristeza .marco-corazones {
+  background: #ffe6f0; /* mismo fondo que otras secciones de corazones */
+  padding: 1rem;
+  border-radius: 15px;
+  position: relative;
+  max-width: 600px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.lugar-tristeza .emociones-lista {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.lugar-tristeza .emociones-lista li {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.lugar-tristeza .hearts-deco {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  font-size: 2rem;
+}
+
+.lugar-tristeza .emoji-linea {
+  display: inline-block;
+  animation: mover 3s infinite alternate;
+  font-size: 1.5rem;
+  margin: 0 2px;
+}
+
+/* Reutiliza animación mover ya definida antes */
+@keyframes mover {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* ===== SECCIÓN PRINCIPAL ===== */
+.interaccion {
+  background: #ffe1eb;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+.interaccion-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.emoji-rosa {
+  display: inline-block;
+  animation: flotar 3s infinite ease-in-out;
+}
+
+.bloque {
+  margin-top: 30px;
+}
+
+.subtitulo {
+  color: #6b0034;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+/* ===== FOTO DEL RECUERDO ===== */
+.recuerdo-contenedor {
+  width: 260px;
+  height: 260px;
+  margin: auto;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+}
+
+#fotoRecuerdo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== MENSAJE OCULTO ===== */
+#formularioPassword input {
+  width: 70%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #ff2e63;
+  outline: none;
+  margin-bottom: 10px;
+}
+
+.btn {
+  background: #ff2e63;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.btn:hover {
+  background: #ff5180;
+}
+
+.oculto {
+  display: none;
+}
+
+.error {
+  color: red;
+  height: 20px;
+}
+
+.mensaje-texto {
+  font-size: 20px;
+  color: #6b0034;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  line-height: 1.6;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+}
+
+.bloquear {
+  background: #6b0034;
+}
+
+/* ===== CORAZONES DECORATIVOS ===== */
+.heart {
+  position: absolute;
+  font-size: 25px;
+  opacity: 0.85;
+  animation: flotar 4s infinite ease-in-out;
+}
+
+.heart-1 { top: 10px; left: 10px; }
+.heart-2 { top: 10px; right: 10px; }
+.heart-3 { bottom: 10px; left: 10px; }
+.heart-4 { bottom: 10px; right: 10px; }
+
+/* ===== ANIMACIÓN DE BESOS ===== */
+.beso {
+  position: fixed;
+  font-size: 30px;
+  animation: caer linear forwards;
+  bottom: 0;
+}
+
+@keyframes caer {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-120vh) scale(1.6); opacity: 0; }
+}
+
+/* ===== ANIMACIÓN FLOTAR ===== */
+@keyframes flotar {
+  0% { transform: translateY(0) scale(1); }
+  25% { transform: translateY(-6px) scale(1.1); }
+  50% { transform: translateY(0) scale(1); }
+  75% { transform: translateY(6px) scale(1.05); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+/* ===== NUEVA SECCIÓN: Gracias por… ===== */
+.gracias {
+  background: #ffe1eb;           
+  max-width: 900px;              
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+/* Título */
+.gracias-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.gracias-titulo .emoji-rosa {
+  display: inline-block;
+  animation: flotar 3s infinite ease-in-out;
+}
+
+/* Lista */
+.gracias-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 20px;
+  color: #6b0034;
+  line-height: 2.3;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+/* Corazones rojos flotando */
+.gracias .heart {
+  position: absolute;
+  font-size: 25px;
+  opacity: 0.85;
+  animation: flotar 4s infinite ease-in-out;
+}
+
+.heart-1 { top: 14px; left: 14px; animation-delay: 0.2s; }
+.heart-2 { top: 14px; right: 14px; animation-delay: 0.5s; }
+.heart-3 { bottom: 14px; left: 14px; animation-delay: 0.8s; }
+.heart-4 { bottom: 14px; right: 14px; animation-delay: 1.1s; }
+
+/* Misma animación flotante */
+@keyframes flotar {
+  0% { transform: translateY(0) scale(1); }
+  25% { transform: translateY(-6px) scale(1.1); }
+  50% { transform: translateY(0) scale(1); }
+  75% { transform: translateY(6px) scale(1.05); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  .gracias { padding: 28px; }
+  .gracias-titulo { font-size: 26px; }
+  .gracias-lista { font-size: 18px; }
+  .gracias .heart { font-size: 21px; }
+}
+
+/* ===== SECTION: Lo que me provocas ===== */
+
+.provocas-section {
+  background: #ffe1eb;                   /* MISMO fondo rosado */
+  max-width: 900px;                      /* MISMO tamaño del cuadro */
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;                   /* MISMA curva */
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18); /* MISMA sombra */
+  position: relative;                    /* Necesario para corazones */
+}
+
+/* Título */
+.provocas-titulo {
+  color: #ff2e63;                        /* MISMO color de título */
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.provocas-titulo .emoji-rosa {
+  display: inline-block;
+  animation: flotar 3s infinite ease-in-out;
+}
+
+/* Contenido */
+.provocas-contenido p {
+  font-size: 20px;
+  color: #6b0034;                        /* MISMO color de texto */
+  line-height: 2.3;
+  margin: 10px 0;
+}
+
+/* ❤️ corazones*
+
+/* ===== SECTION: Frases que me dicen y lo que provocan ===== */
+
+.frases-provocan-section {
+  background: #ffe1eb; 
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+/* Título */
+.frases-provocan-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.frases-provocan-titulo .emoji-rosa {
+  display: inline-block;
+  animation: flotar 3s infinite ease-in-out;
+}
+
+/* Texto */
+.frases-provocan-contenido p {
+  font-size: 20px;
+  color: #6b0034;
+  line-height: 2.3;
+  margin: 12px 0;
+}
+
+/* corazón dentro del texto animado */
+.mov-heart {
+  display: inline-block;
+  animation: flotar 3s infinite ease-in-out;
+  margin-right: 8px;
+  color: red;
+}
+
+/* corazones decorativos */
+.fp-heart {
+  position: absolute;
+  font-size: 25px;
+  animation: flotar 4s infinite ease-in-out;
+  opacity: 0.85;
+  color: red;
+}
+
+.fp-heart.h1 { top: 14px; left: 14px; animation-delay: 0.2s; }
+.fp-heart.h2 { top: 14px; right: 14px; animation-delay: 0.5s; }
+.fp-heart.h3 { bottom: 14px; left: 14px; animation-delay: 0.8s; }
+.fp-heart.h4 { bottom: 14px; right: 14px; animation-delay: 1.1s; }
+
+/* animación flotante */
+@keyframes flotar {
+  0% { transform: translateY(0) scale(1); }
+  25% { transform: translateY(-6px) scale(1.1); }
+  50% { transform: translateY(0) scale(1); }
+  75% { transform: translateY(6px) scale(1.05); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  .frases-provocan-section { padding: 28px; }
+  .frases-provocan-titulo { font-size: 26px; }
+  .frases-provocan-contenido p { font-size: 18px; }
+  .fp-heart { font-size: 21px; }
+}
+/* ===== SECTION: Pequeñas sensaciones ===== */
+
+.sensaciones-section {
+  background: #ffe1eb;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+/* Título */
+.sensaciones-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.sensaciones-titulo .emoji-rosa {
+  display: inline-block;
+  animation: flotar 3s infinite ease-in-out;
+}
+
+/* Contenido */
+.sensaciones-contenido p {
+  font-size: 20px;
+  color: #6b0034;
+  line-height: 2.3;
+  margin: 12px 0;
+}
+
+/* corazones dentro del texto */
+.mov-heart {
+  display: inline-block;
+  animation: flotar 3s infinite ease-in-out;
+  margin-right: 8px;
+  color: red;
+}
+
+/* corazones decorativos */
+.sens-heart {
+  position: absolute;
+  font-size: 25px;
+  opacity: 0.85;
+  animation: flotar 4s infinite ease-in-out;
+  color: red;
+}
+
+.sens-heart.h1 { top: 14px; left: 14px; animation-delay: 0.2s; }
+.sens-heart.h2 { top: 14px; right: 14px; animation-delay: 0.5s; }
+.sens-heart.h3 { bottom: 14px; left: 14px; animation-delay: 0.8s; }
+.sens-heart.h4 { bottom: 14px; right: 14px; animation-delay: 1.1s; }
+
+/* Animación flotante */
+@keyframes flotar {
+  0% { transform: translateY(0) scale(1); }
+  25% { transform: translateY(-6px) scale(1.1); }
+  50% { transform: translateY(0) scale(1); }
+  75% { transform: translateY(6px) scale(1.05); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  .sensaciones-section { padding: 28px; }
+  .sensaciones-titulo { font-size: 26px; }
+  .sensaciones-contenido p { font-size: 18px; }
+  .sens-heart { font-size: 21px; }
+}
+
+/* ===== NUEVA SECCIÓN: Cosas que solo tú desbloqueas en mí ===== */
+.desbloqueas {
+  background: #ffe1eb;        /* MISMO FONDO */
+  max-width: 900px;           /* MISMO TAMAÑO */
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+  position: relative;
+}
+
+/* Título igual que las otras */
+.desbloqueas-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+/* Lista igual a las otras */
+.desbloqueas-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 650px;
+  font-size: 20px;
+  color: #6b0034;
+  line-height: 2.3;
+  text-align: left;
+}
+
+/* Corazones animados dentro del texto */
+.desbloqueas-lista .emoji {
+  display: inline-block;
+  margin-right: 10px;
+  animation: flotar 3s infinite ease-in-out;
+}
+
+/* Corazones decorativos (como en las otras sections) */
+.desbloqueas .heart {
+  position: absolute;
+  font-size: 25px;
+  opacity: 0.85;
+  animation: flotar 4s infinite ease-in-out;
+}
+
+/* Mismas posiciones que las otras sections */
+.heart-1 { top: 14px; left: 14px; animation-delay: 0.2s; }
+.heart-2 { top: 14px; right: 14px; animation-delay: 0.5s; }
+.heart-3 { bottom: 14px; left: 14px; animation-delay: 0.8s; }
+.heart-4 { bottom: 14px; right: 14px; animation-delay: 1.1s; }
+
+/* MISMA ANIMACIÓN */
+@keyframes flotar {
+  0% { transform: translateY(0) scale(1); }
+  25% { transform: translateY(-6px) scale(1.1); }
+  50% { transform: translateY(0) scale(1); }
+  75% { transform: translateY(6px) scale(1.05); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+/* Responsive igual */
+@media (max-width: 520px) {
+  .desbloqueas { padding: 28px; }
+  .desbloqueas-titulo { font-size: 26px; }
+  .desbloqueas-lista { font-size: 18px; }
+  .desbloqueas .heart { font-size: 21px; }
+}
+
+/* ===== SECTION IGUAL A LAS OTRAS ===== */
+.seccion-cartas {
+    background: #ffe1eb;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+    position: relative;
+}
+
+/* Título */
+.titulo-cartas {
+    color: #ff2e63;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* Bloque carta */
+.carta-bloque {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+/* Botón */
+.carta-boton {
+    width: 100%;
+    background: #ff99b4;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.carta-boton:hover {
+    background: #ff7b99;
+}
+
+/* Texto de la carta */
+.carta-texto {
+    display: none;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 12px;
+    box-shadow: 0 0 10px rgba(255, 0, 80, 0.2);
+    border-left: 4px solid #ff2e63;
+    color: #6b0034;
+}
+
+/* ===== CORAZONES ===== */
+.seccion-cartas .heart {
+    position: absolute;
+    font-size: 25px;
+    animation: flotar 4s infinite ease-in-out;
+    opacity: 0.85;
+}
+
+.heart-1 { top: 14px; left: 14px; animation-delay: 0.2s; }
+.heart-2 { top: 14px; right: 14px; animation-delay: 0.5s; }
+.heart-3 { bottom: 14px; left: 14px; animation-delay: 0.8s; }
+.heart-4 { bottom: 14px; right: 14px; animation-delay: 1.1s; }
+
+@keyframes flotar {
+    0% { transform: translateY(0) scale(1); }
+    25% { transform: translateY(-6px) scale(1.1); }
+    50% { transform: translateY(0) scale(1); }
+    75% { transform: translateY(6px) scale(1.05); }
+    100% { transform: translateY(0) scale(1); }
+}
+
+/* ===== SECTION IGUAL A LAS OTRAS ===== */
+.cuando-no-puedas {
+    background: #ffe1eb;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(255, 70, 120, 0.18);
+    position: relative;
+}
+
+/* Título */
+.titulo-cuando {
+    color: #ff2e63;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* Contenedor */
+.caja-container {
+    max-width: 600px;
+    margin: auto;
+}
+
+/* Caja cerrada */
+.caja {
+    background: #ffd3e1;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 0 15px rgba(255, 60, 120, 0.2);
+    border: 2px solid #ff9bb3;
+}
+
+.instruccion {
+    color: #6b0034;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.corazon-boton {
+    font-size: 36px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    animation: flotar 3s infinite ease-in-out;
+}
+
+/* Contador */
+.contador {
+    margin-top: 10px;
+    font-size: 22px;
+    color: #ff2e63;
+    font-weight: bold;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+/* Carta desbloqueada */
+.carta-especial {
+    display: none;
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-top: 20px;
+    color: #6b0034;
+    border-left: 4px solid #ff2e63;
+    box-shadow: 0 0 15px rgba(255, 0, 80, 0.2);
+    line-height: 1.6;
+}
+
+/* Botón cerrar */
+.cerrar-boton {
+    margin-top: 20px;
+    background: #ff7b99;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+/* corazones decorativos */
+.cuando-no-puedas .heart {
+    position: absolute;
+    font-size: 25px;
+    animation: flotar 4s infinite ease-in-out;
+    opacity: 0.85;
+}
+
+.heart-1 { top: 14px; left: 14px; animation-delay: 0.2s; }
+.heart-2 { top: 14px; right: 14px; animation-delay: 0.5s; }
+.heart-3 { bottom: 14px; left: 14px; animation-delay: 0.8s; }
+.heart-4 { bottom: 14px; right: 14px; animation-delay: 1.1s; }
+
+@keyframes flotar {
+    0% { transform: translateY(0) scale(1); }
+    25% { transform: translateY(-6px) scale(1.1); }
+    50% { transform: translateY(0) scale(1); }
+    75% { transform: translateY(6px) scale(1.05); }
+    100% { transform: translateY(0) scale(1); }
+}
+
+.deseos-section {
+  text-align: center;
+  margin: 40px auto;
+}
+
+.deseos-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.deseos-sub {
+  color: #6b0034;
+  margin-bottom: 20px;
+}
+
+/* Caja igual que las otras secciones */
+.deseos-caja {
+  position: relative;
+  margin: 0 auto;
+  max-width: 900px;
+  width: 100%;
+  height: 300px;
+  padding: 20px;
+  background: #ffe1eb;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(255,70,120,0.18);
+  overflow: hidden;
+}
+
+/* Corazones rojos animados */
+.d-heart {
+  position: absolute;
+  font-size: 30px;
+  opacity: 0.85;
+  animation: flotar 3s infinite ease-in-out;
+}
+.d-h1 { top: 10px; left: 10px; }
+.d-h2 { top: 10px; right: 10px; }
+.d-h3 { bottom: 10px; left: 10px; }
+.d-h4 { bottom: 10px; right: 10px; }
+
+@keyframes flotar {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+/* Estrella */
+.estrella {
+  position: absolute;
+  font-size: 36px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Mensaje */
+.mensaje-deseo {
+  position: absolute;
+  bottom: 15px;
+  left: 10px;
+  right: 10px;
+  font-size: 18px;
+  color: #6b0034;
+  text-align: center;
+  pointer-events: none;
+}
+
+/* Responsive */
+@media(max-width:520px){
+  .deseos-caja { height: 250px; }
+  .d-heart { font-size: 25px; }
+  .estrella { font-size: 30px; }
+  .mensaje-deseo { font-size: 16px; }
+}
+
+.latidos-section {
+  text-align: center;
+  margin: 40px auto;
+}
+
+.latidos-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.latidos-sub {
+  color: #6b0034;
+  margin-bottom: 20px;
+}
+
+/* Caja */
+.latidos-caja {
+  position: relative;
+  margin: 0 auto;
+  max-width: 900px;
+  width: 100%;
+  height: 300px;
+  padding: 20px;
+  background: #ffe1eb;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(255,70,120,0.18);
+  overflow: hidden;
+}
+
+/* Corazones rojos en los bordes */
+.l-heart {
+  position: absolute;
+  font-size: 30px;
+  opacity: 0.85;
+  animation: flotar 3s infinite ease-in-out;
+}
+.l-h1 { top: 10px; left: 10px; }
+.l-h2 { top: 10px; right: 10px; }
+.l-h3 { bottom: 10px; left: 10px; }
+.l-h4 { bottom: 10px; right: 10px; }
+
+/* Corazón central interactivo */
+.corazon-latido {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 60px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Animación de latido */
+@keyframes latir {
+  0% { transform: translate(-50%, -50%) scale(1); }
+  25% { transform: translate(-50%, -50%) scale(1.2); }
+  50% { transform: translate(-50%, -50%) scale(1); }
+  75% { transform: translate(-50%, -50%) scale(1.2); }
+  100% { transform: translate(-50%, -50%) scale(1); }
+}
+
+/* Mensaje */
+.mensaje-latido {
+  position: absolute;
+  bottom: 15px;
+  left: 10px;
+  right: 10px;
+  font-size: 18px;
+  color: #6b0034;
+  text-align: center;
+  pointer-events: none;
+}
+
+/* Movimiento flotante de corazones */
+@keyframes flotar {
+  0% { transform: translateY(0) scale(1); }
+  25% { transform: translateY(-6px) scale(1.1); }
+  50% { transform: translateY(0) scale(1); }
+  75% { transform: translateY(6px) scale(1.05); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+/* Responsive */
+@media(max-width:520px){
+  .latidos-caja { height: 250px; }
+  .l-heart { font-size: 25px; }
+  .corazon-latido { font-size: 50px; }
+  .mensaje-latido { font-size: 16px; }
+}
+.audio-cierre {
+  text-align: center;
+  margin: 40px auto;
+}
+
+.audio-titulo {
+  color: #ff2e63;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* Caja principal */
+.audio-caja {
+  position: relative;
+  max-width: 900px;
+  width: 100%;
+  padding: 40px;
+  background: #ffe1eb; /* mismo fondo que otras secciones */
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(255,70,120,0.18);
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+/* Corazones rojos en los bordes */
+.a-heart {
+  position: absolute;
+  font-size: 25px;
+  opacity: 0.85;
+  animation: flotar 4s infinite ease-in-out;
+}
+.a-h1 { top: 14px; left: 14px; }
+.a-h2 { top: 14px; right: 14px; }
+.a-h3 { bottom: 14px; left: 14px; }
+.a-h4 { bottom: 14px; right: 14px; }
+
+/* Animación flotante de los corazones */
+@keyframes flotar {
+  0% { transform: translateY(0) scale(1); }
+  25% { transform: translateY(-6px) scale(1.1); }
+  50% { transform: translateY(0) scale(1); }
+  75% { transform: translateY(6px) scale(1.05); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+/* Audio */
+#audio-cierre {
+  width: 100%;
+  margin-top: 20px;
+  cursor: pointer;
+  border-radius: 12px;
+  outline: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover del audio */
+#audio-cierre:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 20px rgba(255,70,120,0.3);
+}
+
+/* Mensaje que aparece al hover */
+.mensaje-hover {
+  display: none;
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #ff0057; /* rosa carmesí */
+  color: white;
+  border-radius: 15px;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: left;
+  transition: opacity 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  .audio-caja { padding: 28px; }
+  .audio-titulo { font-size: 26px; }
+  .a-heart { font-size: 21px; }
+  .mensaje-hover { font-size: 14px; }
+}
